@@ -28,7 +28,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: "#fff",
+    backgroundColor: "#fff7ef",
   },
   logo: { width: 150, height: 150, marginBottom: 20, borderRadius: 20 },
   title: { fontFamily: "Kanit_700Bold", fontSize: 28, color: "#4A3B32" },

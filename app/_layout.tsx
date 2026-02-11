@@ -47,6 +47,11 @@ export default function RootLayout() {
           headerBackButtonDisplayMode: "minimal",
           headerTitleAlign: "center",
           headerStyle: { backgroundColor: "#311d1d" },
+          headerTitleStyle: {
+            fontFamily: "Kanit_700Bold",
+            fontSize: 18,
+            color: "#fff",
+          },
         }}
       />
     </Stack>
